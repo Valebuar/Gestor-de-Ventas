@@ -1,6 +1,5 @@
-from conexion.BasededatosAdmonventasBD import DatabaseConnection, DATABASE_CONFIG
+from .db_config import db
 
-db = DatabaseConnection(**DATABASE_CONFIG)
 
 class DetalleVenta:
     def __init__(self, detalle_id, venta_id, producto_id, cantidad, precio_unitario):
